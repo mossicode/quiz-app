@@ -1,0 +1,8 @@
+.correct{
+    background-color: #dffff2;
+    border-color: #00d397;
+}
+.wrong{
+    background: #ffebeb;
+    border-color: #ff4a4a;
+}
